@@ -1,3 +1,6 @@
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?logo=github)](https://github.com/ThakurLabsAI/Chaos-Bench)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow)](https://huggingface.co/datasets/ThakurLabsAI/Chaos-Bench)
+
 # CNR-Bench
 
 **Release:** 0.2.0-alpha (27 November 2026)  
