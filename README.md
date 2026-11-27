@@ -7,6 +7,13 @@ CNR-Bench is a controlled diagnostic study of whether language models can execut
 
 ---
 
+## Hugging Face Dataset
+
+[![HF Dataset](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow)]((https://huggingface.co/datasets/ThakurLabsAI/Chaos-Bench))]
+
+Public prompts + aggregate results are also available on Hugging Face:
+→ https://huggingface.co/datasets/YOUR_USERNAME/CNR-Bench
+
 ## Current status
 
 ### CVS-2 — completed diagnostic pilot (public)
