@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use CNR-Bench CVS-2, please cite the accompanying manuscript and specify the CVS-2 version."
+title: "CNR-Bench CVS-2: A Controlled Pilot for Specification-Conditioned Mathematical Execution"
+type: dataset
+version: 0.2.0-alpha
+date-released: 2026-11-27
+authors:
+  - name: "Anonymous authors"
+  - name: "Author details to be completed before formal submission"
+abstract: >-
+  A synthetic diagnostic evaluation of specification-conditioned mathematical execution
+  in language models, using matched framing, local rule overrides, and metamorphic companions.
+license: "See LICENSE-DATA.md; data license requires author confirmation."

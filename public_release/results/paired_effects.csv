@@ -1,0 +1,22 @@
+model,comparison,n_pairs,difference_cnr_minus_neutral,ci95_low,ci95_high,difference_in_accuracy,discordant_a_correct_b_wrong,discordant_a_wrong_b_correct,mcnemar_exact_p_iid_descriptive
+Claude_Opus_5_5,default_frame_effect,80,0.0,-0.0375,0.0375,,,,
+Claude_Opus_5_5,override_frame_effect,80,0.075,0.0,0.15,,,,
+Claude_Sonnet_5_5,default_frame_effect,80,-0.025,-0.1,0.05,,,,
+Claude_Sonnet_5_5,override_frame_effect,80,0.025,-0.025,0.0875,,,,
+Qwen3_8B_4bit_direct,default_frame_effect,80,0.0,0.0,0.0,,,,
+Qwen3_8B_4bit_direct,override_frame_effect,80,0.0125,0.0,0.0375,,,,
+Claude_Opus_5_5 vs Claude_Sonnet_5_5,model_accuracy_default_cnr,80,,0.7125,0.875,0.8,64,0,1.0842021724855044e-19
+Claude_Opus_5_5 vs Claude_Sonnet_5_5,model_accuracy_default_neutral,80,,0.7125,0.8375,0.775,62,0,4.336808689942018e-19
+Claude_Opus_5_5 vs Claude_Sonnet_5_5,model_accuracy_metamorphic,80,,0.625,0.825,0.725,59,1,1.0581813203458523e-16
+Claude_Opus_5_5 vs Claude_Sonnet_5_5,model_accuracy_override_cnr,80,,0.6,0.7625,0.6875,55,0,5.551115123125783e-17
+Claude_Opus_5_5 vs Claude_Sonnet_5_5,model_accuracy_override_neutral,80,,0.5625,0.7125,0.6375,51,0,8.881784197001252e-16
+Claude_Opus_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_default_cnr,80,,0.8625,0.9625,0.9125,73,0,2.117582368135751e-22
+Claude_Opus_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_default_neutral,80,,0.85,0.9625,0.9125,73,0,2.117582368135751e-22
+Claude_Opus_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_metamorphic,80,,0.8375,0.95,0.9,72,0,4.235164736271502e-22
+Claude_Opus_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_override_cnr,80,,0.65,0.8,0.725,58,0,6.938893903907228e-18
+Claude_Opus_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_override_neutral,80,,0.5875,0.725,0.6625,53,0,2.220446049250313e-16
+Claude_Sonnet_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_default_cnr,80,,0.05,0.1875,0.1125,9,0,0.00390625
+Claude_Sonnet_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_default_neutral,80,,0.075,0.2,0.1375,11,0,0.0009765625
+Claude_Sonnet_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_metamorphic,80,,0.1,0.2625,0.175,14,0,0.0001220703125
+Claude_Sonnet_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_override_cnr,80,,-0.0125,0.0875,0.0375,4,1,0.375
+Claude_Sonnet_5_5 vs Qwen3_8B_4bit_direct,model_accuracy_override_neutral,80,,0.0,0.0625,0.025,2,0,0.5

@@ -1,0 +1,1 @@
+The complete manuscript draft is provided in Markdown and Word format. It deliberately reports CVS-2 as a pilot and identifies the genuine human-review and balanced-confirmation work still required before strong benchmark claims.

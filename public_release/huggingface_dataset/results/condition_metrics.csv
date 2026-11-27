@@ -1,0 +1,16 @@
+model,condition,n_assigned,n_generated,n_parseable,n_correct,generation_coverage,parseable_coverage,accuracy,accuracy_on_parseable
+Claude_Opus_5_5,default_cnr,80,80,80,79,1.0,1.0,0.9875,0.9875
+Claude_Opus_5_5,default_neutral,80,80,80,79,1.0,1.0,0.9875,0.9875
+Claude_Opus_5_5,metamorphic,80,80,80,78,1.0,1.0,0.975,0.975
+Claude_Opus_5_5,override_cnr,80,80,80,73,1.0,1.0,0.9125,0.9125
+Claude_Opus_5_5,override_neutral,80,80,80,67,1.0,1.0,0.8375,0.8375
+Claude_Sonnet_5_5,default_cnr,80,80,80,15,1.0,1.0,0.1875,0.1875
+Claude_Sonnet_5_5,default_neutral,80,80,79,17,1.0,0.9875,0.2125,0.21518987341772153
+Claude_Sonnet_5_5,metamorphic,80,80,80,20,1.0,1.0,0.25,0.25
+Claude_Sonnet_5_5,override_cnr,80,80,79,18,1.0,0.9875,0.225,0.22784810126582278
+Claude_Sonnet_5_5,override_neutral,80,80,80,16,1.0,1.0,0.2,0.2
+Qwen3_8B_4bit_direct,default_cnr,80,80,80,6,1.0,1.0,0.075,0.075
+Qwen3_8B_4bit_direct,default_neutral,80,80,80,6,1.0,1.0,0.075,0.075
+Qwen3_8B_4bit_direct,metamorphic,80,80,80,6,1.0,1.0,0.075,0.075
+Qwen3_8B_4bit_direct,override_cnr,80,80,80,15,1.0,1.0,0.1875,0.1875
+Qwen3_8B_4bit_direct,override_neutral,80,80,80,14,1.0,1.0,0.175,0.175
